@@ -38,7 +38,8 @@
 
 10)Git log:
 
-![Screenshot 2025-02-23 143509](https://github.com/user-attachments/assets/1ee8f8df-e724-4947-abcb-9580551e8d62)
+![image](https://github.com/user-attachments/assets/0812ba66-ef56-40e5-bc0c-1d671c9b0ac9)
+
 
 
 
