@@ -20,6 +20,7 @@
 
 
 6)Created text document:
+
 ![image](https://github.com/user-attachments/assets/46074a17-6952-4be9-8294-bda930d95c57)
 
 
