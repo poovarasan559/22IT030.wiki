@@ -36,5 +36,9 @@
    
    ![image](https://github.com/user-attachments/assets/4660013b-d72b-4a6a-bb82-fbb15cd7eedf)
 
+10)Git log:
+
+![Screenshot 2025-02-23 143509](https://github.com/user-attachments/assets/1ee8f8df-e724-4947-abcb-9580551e8d62)
+
 
 
