@@ -47,4 +47,11 @@
    
 ![image](https://github.com/user-attachments/assets/f26459f4-9225-430e-aef4-36fc1c1774e5)
 
-13)
+13)To run the web application in the container localhost:
+
+      
+![image](https://github.com/user-attachments/assets/4e458d97-cc05-468d-8866-f05e90aabb7f)
+
+14)Run localhost:80 in browser:
+   
+![image](https://github.com/user-attachments/assets/647d71ed-74f0-45cc-8976-161e64c14c0f)
