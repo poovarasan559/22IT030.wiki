@@ -38,6 +38,13 @@
 
            Use `docker rm <container id>`
 
-11)Pulling docker image:
+11)Pulling docker (docker/getting-started):
      
 ![image](https://github.com/user-attachments/assets/0f6cef3d-be46-4de8-b87b-3246c0fe5194)
+
+12)Run docker (docker/getting-started):
+
+   
+![image](https://github.com/user-attachments/assets/f26459f4-9225-430e-aef4-36fc1c1774e5)
+
+13)
