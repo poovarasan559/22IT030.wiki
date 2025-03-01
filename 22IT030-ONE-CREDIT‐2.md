@@ -60,3 +60,8 @@
 
      
 ![image](https://github.com/user-attachments/assets/f14008ae-bdd4-40ab-8a3d-ed7232ae16cc)
+
+16)Docker logout:
+
+     
+![image](https://github.com/user-attachments/assets/d1774d17-aaeb-45ef-a51b-55ccb08dcbfc)
