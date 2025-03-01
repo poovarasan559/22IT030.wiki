@@ -33,3 +33,7 @@
 9)To view created container:
     
 ![image](https://github.com/user-attachments/assets/5cca6970-3690-4c72-b36c-2b6e20d6b72c)
+
+10)To delete a docker container:
+
+           Use `docker rm <container id>`
