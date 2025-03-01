@@ -17,3 +17,8 @@
 5)Pulled Docker image (hello-world):
       
 ![image](https://github.com/user-attachments/assets/6fe61929-e40f-416b-9521-721be439dd2d)
+
+6)Deleted the image using(rmi command):
+  
+![image](https://github.com/user-attachments/assets/5e45e859-7fd3-4d8f-9064-5bfa04ae2274)
+
