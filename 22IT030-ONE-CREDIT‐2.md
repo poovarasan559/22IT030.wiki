@@ -5,3 +5,7 @@
 2)Docker version:
      
 ![image](https://github.com/user-attachments/assets/a6f7ff3b-d05d-47ca-a562-198f581eab0f)
+
+3)Seeing docker image:
+    
+![image](https://github.com/user-attachments/assets/1b0056ee-f43f-4492-ad9a-7c75ded64a1d)
