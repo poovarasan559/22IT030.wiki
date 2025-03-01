@@ -22,3 +22,6 @@
   
 ![image](https://github.com/user-attachments/assets/5e45e859-7fd3-4d8f-9064-5bfa04ae2274)
 
+7)Runned docker image(hello-world):
+     
+![image](https://github.com/user-attachments/assets/23674a54-83d0-4f99-89b3-166d7f33885e)
