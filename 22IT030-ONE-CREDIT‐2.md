@@ -9,3 +9,11 @@
 3)Seeing docker image:
     
 ![image](https://github.com/user-attachments/assets/1b0056ee-f43f-4492-ad9a-7c75ded64a1d)
+
+4)Pulling docker image from library (inginx):
+      
+![image](https://github.com/user-attachments/assets/bf38f76f-b00f-4db6-9c7e-5d85e807735f)
+
+5)Pulled Docker image (hello-world):
+      
+![image](https://github.com/user-attachments/assets/6fe61929-e40f-416b-9521-721be439dd2d)
