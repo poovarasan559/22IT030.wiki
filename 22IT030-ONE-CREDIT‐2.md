@@ -55,3 +55,8 @@
 14)Run localhost:80 in browser:
    
 ![image](https://github.com/user-attachments/assets/647d71ed-74f0-45cc-8976-161e64c14c0f)
+
+15)Docker login:
+
+     
+![image](https://github.com/user-attachments/assets/f14008ae-bdd4-40ab-8a3d-ed7232ae16cc)
