@@ -29,3 +29,7 @@
 8)viewing docker container:
     
 ![image](https://github.com/user-attachments/assets/c461a00b-83b6-4912-877c-13cf3002769e)
+
+9)To view created container:
+    
+![image](https://github.com/user-attachments/assets/5cca6970-3690-4c72-b36c-2b6e20d6b72c)
