@@ -25,3 +25,7 @@
 7)Runned docker image(hello-world):
      
 ![image](https://github.com/user-attachments/assets/23674a54-83d0-4f99-89b3-166d7f33885e)
+
+8)viewing docker container:
+    
+![image](https://github.com/user-attachments/assets/c461a00b-83b6-4912-877c-13cf3002769e)
