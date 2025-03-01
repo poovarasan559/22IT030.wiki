@@ -37,3 +37,7 @@
 10)To delete a docker container:
 
            Use `docker rm <container id>`
+
+11)Pulling docker image:
+     
+![image](https://github.com/user-attachments/assets/0f6cef3d-be46-4de8-b87b-3246c0fe5194)
