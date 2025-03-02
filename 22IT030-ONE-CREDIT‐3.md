@@ -14,4 +14,6 @@
     
 ![image](https://github.com/user-attachments/assets/1b164720-a8c4-4141-bf77-8673d3062395)
 
-5)
+5)Pushed image to Docker hub repository:
+   
+![image](https://github.com/user-attachments/assets/4e685323-ef21-42bd-a46a-8f35fbfc5a32)
