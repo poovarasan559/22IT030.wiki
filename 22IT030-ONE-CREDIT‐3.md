@@ -10,4 +10,8 @@
     
 ![image](https://github.com/user-attachments/assets/ff26a35e-c826-4c15-9254-b0e37fbcb7f1)
 
-4)
+4)Login to Docker:
+    
+![image](https://github.com/user-attachments/assets/1b164720-a8c4-4141-bf77-8673d3062395)
+
+5)
