@@ -21,3 +21,12 @@
   
 ![image](https://github.com/user-attachments/assets/95a82590-53df-4310-83b4-2967b8a51e3c)
 
+6)Docker compose up:
+    
+![image](https://github.com/user-attachments/assets/32706752-18db-408c-a225-0cb76be13733)
+
+7)Get details in localhost:
+   
+![image](https://github.com/user-attachments/assets/003181a9-93eb-4b0a-aff5-7b534708de1c)
+
+   
