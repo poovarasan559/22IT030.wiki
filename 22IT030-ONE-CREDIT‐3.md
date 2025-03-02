@@ -17,3 +17,7 @@
 5)Pushed image to Docker hub repository:
    
 ![image](https://github.com/user-attachments/assets/4e685323-ef21-42bd-a46a-8f35fbfc5a32)
+
+  
+![image](https://github.com/user-attachments/assets/95a82590-53df-4310-83b4-2967b8a51e3c)
+
