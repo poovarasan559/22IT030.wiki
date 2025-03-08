@@ -20,3 +20,8 @@
 ![image](https://github.com/user-attachments/assets/bc9e62c0-4946-4ec6-b88a-3d9cd5e99986)
 
 6.Create docker-pipeline:
+    
+![image](https://github.com/user-attachments/assets/10bf646c-f935-4dab-850b-25b3460f9ef1)
+
+7.Runned docker-pipeline:
+     
