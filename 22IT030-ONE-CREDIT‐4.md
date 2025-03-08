@@ -13,3 +13,7 @@
 
 4. Create hello-world.yml:
     
+![image](https://github.com/user-attachments/assets/3000af2e-8077-4c56-80dd-9f6018b7c8a0)
+
+5.Runned hello-world.yml:
+    
