@@ -25,3 +25,4 @@
 
 7.Runned docker-pipeline:
      
+![image](https://github.com/user-attachments/assets/584a5a9c-a137-467f-bf3d-84763e5b9c17)
