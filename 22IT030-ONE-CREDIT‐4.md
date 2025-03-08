@@ -17,3 +17,6 @@
 
 5.Runned hello-world.yml:
     
+![image](https://github.com/user-attachments/assets/bc9e62c0-4946-4ec6-b88a-3d9cd5e99986)
+
+6.Create docker-pipeline:
