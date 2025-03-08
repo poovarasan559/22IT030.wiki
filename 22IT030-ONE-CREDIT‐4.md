@@ -1,3 +1,11 @@
 1.ml-model saving:
   
 ![image](https://github.com/user-attachments/assets/3c68a947-723b-476a-9ce1-12e7a2b14fdc)
+
+2.created ml-model.py in our repository:
+   
+![image](https://github.com/user-attachments/assets/729a41b6-bb07-42cf-b149-d3fbe972e8e3)
+
+3.Create dockerfile in our repository:
+
+   
